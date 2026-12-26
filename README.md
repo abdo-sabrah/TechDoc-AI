@@ -10,6 +10,22 @@ The system combines PDF processing, structured table extraction, multilingual em
 
 ---
 
+## Application Demo
+
+The following examples demonstrate TechDoc AI answering industrial questions in English and Arabic.
+
+### English Document QA
+
+Natural-language question answering for industrial pump maintenance, with safety instructions grounded in the technical manual.
+
+![English document question answering for industrial pump maintenance](docs/images/english-pump-maintenance-qa.webp)
+
+### Arabic Structured Lookup
+
+Arabic technical question answering with structured motor data retrieval, returning the requested stator part number with supporting evidence.
+
+![Arabic technical question answering with structured motor data retrieval](docs/images/arabic-motor-lookup.webp)
+
 ## Key Features
 
 - **Bilingual question answering:** Supports Arabic and English technical queries.
