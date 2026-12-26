@@ -1,0 +1,13 @@
+﻿language_folder,filename,pages,text_pages,empty_text_pages,embedded_images,extracted_characters,manual_inspection_notes
+english,01_atlas_copco_gvd_3_12_manual.pdf,60,60,0,87,76725,
+english,02_atlas_copco_gvd_18_manual.pdf,45,45,0,67,54815,
+english,03_grundfos_dp_ef_manual.pdf,44,44,0,2,89877,
+english,04_grundfos_atex_manual.pdf,240,240,0,116,477711,
+english,05_grundfos_pump_installation_manual.pdf,5,5,0,3,9716,
+english,06_parker_directional_control_valve.pdf,28,27,1,25,53032,
+english,07_parker_hydraulic_valve_instructions.pdf,5,5,0,3,9716,
+english,08_parker_valve_station_manual.pdf,2,2,0,1,6532,
+english,09_schneider_electrical_installation_guide.pdf,588,585,3,602,1494657,
+arabic,10_pentair_hydromatic_arabic_pump_manual.pdf,12,12,0,0,39226,"Pages 1-12 inspected. Arabic manual with mixed Arabic/English text, parts tables, component drawings, wiring diagrams, and warranty. Page 8: three parts tables plus a configuration table with horsepower and voltage variations. Page 9: configuration tables, engineering drawings, and a component reference table using رقم البند. Page 10: motor-end components and wiring drawings. Page 11: hazardous-location parts information. Page 12: limited standard warranty."
+bilingual,11_ebara_surface_pumps_multilingual_manual.pdf,40,37,3,10,111177,
+bilingual,12_ebara_evms_multilingual_manual.pdf,312,309,3,155,1413598,"Pages 84-93 inspected for Arabic content. Pages 84-88: safety warnings. Page 89: safety content and a table of values and tightening torques. Pages 90-91: warnings. Page 92: cavitation and warnings about proper electric-pump operation, with Figures 1 and 2. Page 93: instructions, tables, and attached technical documentation. Pages 298 and 307 were not manually inspected."

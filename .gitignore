@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+build/
+dist/
+wheels/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Generated indexes and vector stores
+faiss_index/
+vector_store/
+chroma_db/
+
+# Temporary files
+*.tmp
+*.bak
+# Raw industrial documents
+data/raw/
+
+# OCR evaluation datasets
+data/evaluation/ocr_ground_truth/
+
+# Generated retrieval and processing artifacts
+data/processed/
+data/metadata/processed_pages.*
+
+# Keep lightweight evaluation reports and benchmarks

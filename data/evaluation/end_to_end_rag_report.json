@@ -1,0 +1,336 @@
+{
+    "evaluation": "End-to-End RAG Evaluation",
+    "metrics": {
+        "total_questions": 14,
+        "answerable_questions": 12,
+        "ambiguous_questions": 2,
+        "overall_pass_rate": 1.0,
+        "answer_accuracy": 1.0,
+        "citation_accuracy": 1.0,
+        "language_accuracy": 0.9286,
+        "ambiguous_question_accuracy": 1.0,
+        "validation_rate": 1.0
+    },
+    "results": [
+        {
+            "query_id": "manual_001",
+            "language": "en",
+            "query": "I need the stator part number for the 60 HP motor rated at 460 volts and 1750 RPM.",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "The stator part number is 141580031.",
+            "expected_part_number": "141580031",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_8_table_4_row_31"
+            ],
+            "matched_record_ids": [
+                "page_8_table_4_row_31"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "en",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_002",
+            "language": "ar",
+            "query": "محتاج رقم العضو الثابت للموتور قدرته 60 حصان، جهده 460 فولت وسرعته 1750 دورة في الدقيقة.",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "رقم الجزء الخاص بـ stator هو 141580031.",
+            "expected_part_number": "141580031",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_8_table_4_row_31"
+            ],
+            "matched_record_ids": [
+                "page_8_table_4_row_31"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "ar",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_003",
+            "language": "en",
+            "query": "Which stator part number is listed for the 150-horsepower, 575V, three-phase motor?",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "The stator part number is 141566031.",
+            "expected_part_number": "141566031",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_8_table_4_row_40"
+            ],
+            "matched_record_ids": [
+                "page_8_table_4_row_40"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "en",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_004",
+            "language": "ar",
+            "query": "ما رقم قطعة العضو الثابت لمحرك 150 حصان الذي يعمل على جهد 575 فولت ثلاثي الأوجه؟",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "رقم الجزء الخاص بـ stator هو 141566031.",
+            "expected_part_number": "141566031",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_8_table_4_row_40"
+            ],
+            "matched_record_ids": [
+                "page_8_table_4_row_40"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "ar",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_005",
+            "language": "en",
+            "query": "For model S8LA7500M4-4, what impeller part number should I use?",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "The impeller part number is 135320052.",
+            "expected_part_number": "135320052",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_1_row_3"
+            ],
+            "matched_record_ids": [
+                "page_9_table_1_row_3"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "en",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_006",
+            "language": "ar",
+            "query": "عايز رقم المروحة الخاص بالموديل S8LA7500M4-4.",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "رقم الجزء الخاص بـ impeller هو 135320052.",
+            "expected_part_number": "135320052",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_1_row_3"
+            ],
+            "matched_record_ids": [
+                "page_9_table_1_row_3"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "ar",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_007",
+            "language": "en",
+            "query": "Look up the impeller number for the S12L12500M4-4 motor.",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "The impeller part number is 25456E564.",
+            "expected_part_number": "25456E564",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_1_row_15"
+            ],
+            "matched_record_ids": [
+                "page_9_table_1_row_15"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "en",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_008",
+            "language": "ar",
+            "query": "بالنسبة للموديل S12L12500M4-4، رقم جزء المروحة كام؟",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "رقم الجزء الخاص بـ impeller هو 25456E564.",
+            "expected_part_number": "25456E564",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_1_row_15"
+            ],
+            "matched_record_ids": [
+                "page_9_table_1_row_15"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "ar",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_009",
+            "language": "en",
+            "query": "What is the impeller part number for model S8L10000M5-4?",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "The impeller part number is 25252D558.",
+            "expected_part_number": "25252D558",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_2_row_15"
+            ],
+            "matched_record_ids": [
+                "page_9_table_2_row_15"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "en",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_010",
+            "language": "ar",
+            "query": "ممكن رقم المروحة للموديل S8L10000M5-4؟",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "رقم الجزء الخاص بـ impeller هو 25252D558.",
+            "expected_part_number": "25252D558",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_2_row_15"
+            ],
+            "matched_record_ids": [
+                "page_9_table_2_row_15"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "ar",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_011",
+            "language": "en",
+            "query": "Find the impeller part number used by the S8L3000M48- motor.",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "The impeller part number is 25252D550.",
+            "expected_part_number": "25252D550",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_2_row_47"
+            ],
+            "matched_record_ids": [
+                "page_9_table_2_row_47"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "en",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_012",
+            "language": "ar",
+            "query": "ما رقم المروحة للموتور موديل S8L3000M48-؟",
+            "expected_status": "answerable",
+            "actual_status": "success",
+            "answer": "رقم الجزء الخاص بـ impeller هو 25252D550.",
+            "expected_part_number": "25252D550",
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_2_row_47"
+            ],
+            "matched_record_ids": [
+                "page_9_table_2_row_47"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "ar",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_013",
+            "language": "en",
+            "query": "What is the impeller part number for a 75 HP motor running at 460V, three-phase, and 1750 RPM?",
+            "expected_status": "ambiguous",
+            "actual_status": "success",
+            "answer": "Found 4 matching records. The evidence does not support selecting one result as the only answer. Here are all matching records:\nMatch 1 | Model: S8LA7500M4-4, Horsepower: 75, RPM: 1750 | Part number: 135320052 | Source: 10_pentair_hydromatic_arabic_pump_manual.pdf, page 9, table page_9_table_1, row 3\nMatch 2 | Model: S12L7500M4-4, Horsepower: 75, RPM: 1750 | Part number: 25456E562 | Source: 10_pentair_hydromatic_arabic_pump_manual.pdf, page 9, table page_9_table_1, row 11\nMatch 3 | Model: S4T7500M4-4, Horsepower: 75, RPM: 1750 | Part number: 135321092 | Source: 10_pentair_hydromatic_arabic_pump_manual.pdf, page 9, table page_9_table_2, row 3\nMatch 4 | Model: S8L7500M4-4, Horsepower: 75, RPM: 1750 | Part number: 25252D559 | Source: 10_pentair_hydromatic_arabic_pump_manual.pdf, page 9, table page_9_table_2, row 12",
+            "expected_part_number": null,
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_1_row_3",
+                "page_9_table_1_row_11",
+                "page_9_table_2_row_3",
+                "page_9_table_2_row_12"
+            ],
+            "matched_record_ids": [
+                "page_9_table_1_row_3",
+                "page_9_table_1_row_11",
+                "page_9_table_2_row_3",
+                "page_9_table_2_row_12"
+            ],
+            "language_correct": true,
+            "detected_answer_language": "en",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        },
+        {
+            "query_id": "manual_014",
+            "language": "ar",
+            "query": "ما رقم المروحة لمحرك قدرته 75 حصان ويعمل بجهد 460 فولت ثلاثي الأوجه وبسرعة 1750 دورة في الدقيقة؟",
+            "expected_status": "ambiguous",
+            "actual_status": "success",
+            "answer": "تم العثور على 4 سجلات مطابقة. لا يمكن اختيار رقم جزء واحد باعتباره الإجابة الوحيدة. التفاصيل:\nالنتيجة 1؛ Model: S8LA7500M4-4, Horsepower: 75, RPM: 1750؛ رقم الجزء: 135320052؛ المصدر: 10_pentair_hydromatic_arabic_pump_manual.pdf, page 9, table page_9_table_1, row 3\nالنتيجة 2؛ Model: S12L7500M4-4, Horsepower: 75, RPM: 1750؛ رقم الجزء: 25456E562؛ المصدر: 10_pentair_hydromatic_arabic_pump_manual.pdf, page 9, table page_9_table_1, row 11\nالنتيجة 3؛ Model: S4T7500M4-4, Horsepower: 75, RPM: 1750؛ رقم الجزء: 135321092؛ المصدر: 10_pentair_hydromatic_arabic_pump_manual.pdf, page 9, table page_9_table_2, row 3\nالنتيجة 4؛ Model: S8L7500M4-4, Horsepower: 75, RPM: 1750؛ رقم الجزء: 25252D559؛ المصدر: 10_pentair_hydromatic_arabic_pump_manual.pdf, page 9, table page_9_table_2, row 12",
+            "expected_part_number": null,
+            "answer_correct": true,
+            "citation_correct": true,
+            "expected_record_ids": [
+                "page_9_table_1_row_3",
+                "page_9_table_1_row_11",
+                "page_9_table_2_row_3",
+                "page_9_table_2_row_12"
+            ],
+            "matched_record_ids": [
+                "page_9_table_1_row_3",
+                "page_9_table_1_row_11",
+                "page_9_table_2_row_3",
+                "page_9_table_2_row_12"
+            ],
+            "language_correct": false,
+            "detected_answer_language": "en",
+            "validated": true,
+            "abstained": false,
+            "passed": true
+        }
+    ]
+}

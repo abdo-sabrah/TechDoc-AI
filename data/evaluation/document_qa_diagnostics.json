@@ -1,0 +1,95 @@
+{
+  "question": "What safety precautions should be followed before performing maintenance on the pump?",
+  "evidence_count": 10,
+  "total_evidence_characters": 11039,
+  "evidence_details": [
+    {
+      "evidence_number": 1,
+      "document": "02_atlas_copco_gvd_18_manual.pdf",
+      "page_number": 31,
+      "chunk_id": "page::02_atlas_copco_gvd_18_manual.pdf::p31::chunk_0000",
+      "characters": 1146
+    },
+    {
+      "evidence_number": 2,
+      "document": "01_atlas_copco_gvd_3_12_manual.pdf",
+      "page_number": 45,
+      "chunk_id": "page::01_atlas_copco_gvd_3_12_manual.pdf::p45::chunk_0000",
+      "characters": 1110
+    },
+    {
+      "evidence_number": 3,
+      "document": "02_atlas_copco_gvd_18_manual.pdf",
+      "page_number": 31,
+      "chunk_id": "page::02_atlas_copco_gvd_18_manual.pdf::p31::chunk_0001",
+      "characters": 1177
+    },
+    {
+      "evidence_number": 4,
+      "document": "12_ebara_evms_multilingual_manual.pdf",
+      "page_number": 20,
+      "chunk_id": "page::12_ebara_evms_multilingual_manual.pdf::p20::chunk_0000",
+      "characters": 1195
+    },
+    {
+      "evidence_number": 5,
+      "document": "01_atlas_copco_gvd_3_12_manual.pdf",
+      "page_number": 45,
+      "chunk_id": "page::01_atlas_copco_gvd_3_12_manual.pdf::p45::chunk_0001",
+      "characters": 1195
+    },
+    {
+      "evidence_number": 6,
+      "document": "01_atlas_copco_gvd_3_12_manual.pdf",
+      "page_number": 31,
+      "chunk_id": "page::01_atlas_copco_gvd_3_12_manual.pdf::p31::chunk_0000",
+      "characters": 1149
+    },
+    {
+      "evidence_number": 7,
+      "document": "02_atlas_copco_gvd_18_manual.pdf",
+      "page_number": 5,
+      "chunk_id": "page::02_atlas_copco_gvd_18_manual.pdf::p5::chunk_0001",
+      "characters": 1144
+    },
+    {
+      "evidence_number": 8,
+      "document": "12_ebara_evms_multilingual_manual.pdf",
+      "page_number": 14,
+      "chunk_id": "page::12_ebara_evms_multilingual_manual.pdf::p14::chunk_0003",
+      "characters": 1152
+    },
+    {
+      "evidence_number": 9,
+      "document": "03_grundfos_dp_ef_manual.pdf",
+      "page_number": 6,
+      "chunk_id": "page::03_grundfos_dp_ef_manual.pdf::p6::chunk_0000",
+      "characters": 1187
+    },
+    {
+      "evidence_number": 10,
+      "document": "06_parker_directional_control_valve.pdf",
+      "page_number": 9,
+      "chunk_id": "page::06_parker_directional_control_valve.pdf::p9::chunk_0003",
+      "characters": 584
+    }
+  ],
+  "retrieval": {
+    "candidate_limit": 50,
+    "faiss_page_chunks": 50,
+    "bm25_page_chunks": 50,
+    "fused_page_chunks": 85
+  },
+  "evidence_preview": [
+    {
+      "document": "02_atlas_copco_gvd_18_manual.pdf",
+      "page_number": 31,
+      "content": "6996 0220 30 Issue B\n28\nInstruction Book \n5\nMaintenance\n5.1\nSafety information\n\nA suitably trained and supervised technician must maintain the pump.\n\nEnsure that the maintenance technician is familiar with the safety procedures which relate \nto the pump-oil and the products processed by the pumping-system.\n\nAllow the pump to cool to a safe temperature before starting maintenance work.\n\nIsolate the pump and other components in the pumping system from the electrical supply \nso that they can not be operated accidentally.\n\nAfter maintenance is completed, recheck the pump rotation direction if the electrical \nsupply has been disconnected.\n\nDo not reuse O-rings and seals if they are damaged.\n\nThe pump and its oil will be contaminated with the process chemicals that have been \npumped during operation. Ensure that the pump is decontaminated before maintenance \nand that adequate precautions are taken to protect people from the effects of dangerous \nsubstances if contamination has occurre"
+    },
+    {
+      "document": "01_atlas_copco_gvd_3_12_manual.pdf",
+      "page_number": 45,
+      "content": "6996 0221 80 Issue B\n36\nInstruction Book \n5\nMaintenance\n5.1\nSafety information\n\nA suitably trained and supervised technician must maintain the pump. Obey local and \nnational safety requirements.\n\nEnsure that the maintenance technician is familiar with the safety procedures which relate \nto the pump-oil and the products processed by the pumping system.\n\nCheck that all the required parts are available and of the correct type before starting work.\n\nIsolate the pump and other components from the electrical supply so that they cannot be \noperated accidentally.\n\nAllow the pump to cool (so that it is at a safe temperature for skin contact) before starting \nmaintenance work. Make sure the pump is switched off in case the thermal overload \ndevice restarts the pump.\n\nDo not reuse O-rings and seals if they are damaged.\n\nAfter maintenance is completed, recheck the direction of pump rotation if the electrical \nsupply has been disconnected.\n\nThe pump and the pump-oil will be contaminated wit"
+    }
+  ]
+}

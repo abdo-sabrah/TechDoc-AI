@@ -1,0 +1,2162 @@
+[
+  {
+    "record_id": "page_8_table_4_row_2",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "20–15",
+      "voltage": 200,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141632031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_3",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "20–15",
+      "voltage": 230,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141630031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_4",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "20–15",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141630031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_5",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "20–15",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141636031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_6",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "25",
+      "voltage": 200,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141622031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_7",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "25",
+      "voltage": 230,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141620031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_8",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "25",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141620031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_9",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "25",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141626031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_10",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "30",
+      "voltage": 200,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141622031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_11",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "30",
+      "voltage": 230,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141620031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_12",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "30",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141620031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_13",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "30",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 870
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141626031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_14",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "30",
+      "voltage": 200,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141612031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_15",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "30",
+      "voltage": 230,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141610031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_16",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "30",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141610031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_17",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "30",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141616031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_18",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "40",
+      "voltage": 200,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141612031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_19",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "40",
+      "voltage": 230,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141610031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_20",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "40",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141610031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_21",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "40",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141616031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_22",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "50",
+      "voltage": 230,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141600031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_23",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "50",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141600031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_24",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "50",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141606031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_25",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "60",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141590031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_26",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "60",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141596031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_27",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "75",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141590031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_28",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "75",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141596031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_29",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "50",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141580031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_30",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "50",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141586031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_31",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "60",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141580031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_32",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "60",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141586031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_33",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "75",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141580031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_34",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "75",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141586031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_35",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "100",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141570031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_36",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "100",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141576031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_37",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "125",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141560031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_38",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "125",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141566031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_39",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "150",
+      "voltage": 460,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141560031"
+    }
+  },
+  {
+    "record_id": "page_8_table_4_row_40",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 8,
+    "table": "page_8_table_4",
+    "configuration": {
+      "model": null,
+      "horsepower": "150",
+      "voltage": 575,
+      "phase": 3,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "stator",
+      "field": "B1_stator_part_number",
+      "part_number": "141566031"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_3",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S8LA7500M4-4",
+      "horsepower": "75",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135320052"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_4",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S8LA7500M5-4",
+      "horsepower": "75",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135320052"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_5",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S8LA10000M4-4",
+      "horsepower": "100",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135320012"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_6",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S8LA10000M5-4",
+      "horsepower": "100",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135320012"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_7",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S8LA12500M4-4",
+      "horsepower": "125",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135320092"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_8",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S8LA12500M5-4",
+      "horsepower": "125",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135320092"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_11",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L7500M4-4",
+      "horsepower": "75",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E562"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_12",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L7500M5-4",
+      "horsepower": "75",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E562"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_13",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L10000M4-4",
+      "horsepower": "100",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E563"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_14",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L10000M5-4",
+      "horsepower": "100",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E563"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_15",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L12500M4-4",
+      "horsepower": "125",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E564"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_16",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L12500M5-4",
+      "horsepower": "125",
+      "voltage": "275/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E564"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_17",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L15000M4-4",
+      "horsepower": "150",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E565"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_18",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L15000M5-4",
+      "horsepower": "150",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E565"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_20",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L40000M3-6",
+      "horsepower": "40",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E560"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_21",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L40000M4-6",
+      "horsepower": "40",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E560"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_22",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L40000M5-6",
+      "horsepower": "40",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E560"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_23",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L50000M3-6",
+      "horsepower": "50",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E560"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_24",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L50000M4-6",
+      "horsepower": "50",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E555"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_25",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L50000M5-6",
+      "horsepower": "50",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E555"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_26",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L60000M4-6",
+      "horsepower": "60",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E553"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_27",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L60000M5-6",
+      "horsepower": "60",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E553"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_28",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L75000M4-6",
+      "horsepower": "75",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E552"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_29",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L75000M5-6",
+      "horsepower": "75",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E552"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_31",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L1500M6-8",
+      "horsepower": "15",
+      "voltage": "200/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E561"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_32",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L1500M3-8",
+      "horsepower": "15",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E561"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_33",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L1500M4-8",
+      "horsepower": "15",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E561"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_34",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L1500M5-8",
+      "horsepower": "15",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E561"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_35",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L2000M6-8",
+      "horsepower": "20",
+      "voltage": "200/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E556"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_36",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L2000M3-8",
+      "horsepower": "20",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E556"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_37",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L2000M4-8",
+      "horsepower": "20",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E556"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_38",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L2000M5-8",
+      "horsepower": "20",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E556"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_39",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L2500M6-8",
+      "horsepower": "25",
+      "voltage": "200/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E554"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_40",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L2500M3-8",
+      "horsepower": "25",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E554"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_41",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L2500M4-8",
+      "horsepower": "25",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E554"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_42",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L2500M5-8",
+      "horsepower": "25",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E554"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_43",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L3000M6-8",
+      "horsepower": "30",
+      "voltage": "200/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E552"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_44",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L3000M3-8",
+      "horsepower": "30",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E552"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_45",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L3000M4-8",
+      "horsepower": "30",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E552"
+    }
+  },
+  {
+    "record_id": "page_9_table_1_row_46",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_1",
+    "configuration": {
+      "model": "S12L3000M5-8",
+      "horsepower": "30",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25456E552"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_3",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S4T7500M4-4",
+      "horsepower": "75",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135321092"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_4",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S4T7500M5-4",
+      "horsepower": "75",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135321092"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_5",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S4T10000M4-4",
+      "horsepower": "100",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135321052"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_6",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S4T10000M5-4",
+      "horsepower": "100",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135321052"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_7",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S4T12500M4-4",
+      "horsepower": "125",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135321012"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_8",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S4T12500M5-4",
+      "horsepower": "125",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135321012"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_9",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S4T15000M4-4",
+      "horsepower": "150",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "135321262"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_12",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L7500M4-4",
+      "horsepower": "75",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D559"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_13",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L7500M5-4",
+      "horsepower": "75",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D559"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_14",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L10000M4-4",
+      "horsepower": "100",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D558"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_15",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L10000M5-4",
+      "horsepower": "100",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D558"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_16",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L12500M4-4",
+      "horsepower": "125",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D556"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_17",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L12500M5-4",
+      "horsepower": "125",
+      "voltage": "275/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D556"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_18",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L15000M4-4",
+      "horsepower": "150",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D551"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_19",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L15000M5-4",
+      "horsepower": "150",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1750
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D551"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_21",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L3000M6-6",
+      "horsepower": "30",
+      "voltage": "200/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D558"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_22",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L3000M3-6",
+      "horsepower": "30",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D558"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_23",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L3000M4-6",
+      "horsepower": "30",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D558"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_24",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L3000M5-6",
+      "horsepower": "30",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D558"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_25",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L40000M6-6",
+      "horsepower": "40",
+      "voltage": "200/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D553"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_26",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L40000M3-6",
+      "horsepower": "40",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D553"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_27",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L40000M4-6",
+      "horsepower": "40",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D553"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_28",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L40000M5-6",
+      "horsepower": "40",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D553"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_29",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L50000M3-6",
+      "horsepower": "50",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D551"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_30",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L50000M4-6",
+      "horsepower": "50",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D551"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_31",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L50000M5-6",
+      "horsepower": "50",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D551"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_32",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L60000M4-6",
+      "horsepower": "60",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D550"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_33",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L60000M5-6",
+      "horsepower": "60",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 1150
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D550"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_35",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L1500M6-8",
+      "horsepower": "15",
+      "voltage": "200/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D557"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_36",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L1500M3-8",
+      "horsepower": "15",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D557"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_37",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L1500M4-8",
+      "horsepower": "15",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D557"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_38",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L1500M5-8",
+      "horsepower": "15",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D557"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_39",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L2000M6-8",
+      "horsepower": "20",
+      "voltage": "200/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D552"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_40",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L2000M3-8",
+      "horsepower": "20",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D552"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_41",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L2000M4-8",
+      "horsepower": "20",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D552"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_42",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L2000M5-8",
+      "horsepower": "20",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D552"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_43",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L2500M6-8",
+      "horsepower": "25",
+      "voltage": "200/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D550"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_44",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L2500M3-8",
+      "horsepower": "25",
+      "voltage": "230/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D550"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_45",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L2500M4-8",
+      "horsepower": "25",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D550"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_46",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L2500M5-8",
+      "horsepower": "25",
+      "voltage": "575/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D550"
+    }
+  },
+  {
+    "record_id": "page_9_table_2_row_47",
+    "document": "10_pentair_hydromatic_arabic_pump_manual.pdf",
+    "page": 9,
+    "table": "page_9_table_2",
+    "configuration": {
+      "model": "S8L3000M48-",
+      "horsepower": "30",
+      "voltage": "460/3",
+      "phase": null,
+      "rpm": 870
+    },
+    "target": {
+      "component": "impeller",
+      "field": "impeller_part_number",
+      "part_number": "25252D550"
+    }
+  }
+]
