@@ -301,7 +301,9 @@ TechDoc-AI/
 │
 ├── notebooks/
 │
-├── app/
+├── app.py
+│
+├── scripts/
 │
 ├── pyproject.toml
 ├── uv.lock
@@ -309,34 +311,82 @@ TechDoc-AI/
 └── README.md
 ```
 
-## Installation
+## Installation and Setup
 
-### Requirements
+### Prerequisites
 
 - Python 3.11 or later.
-- [uv](https://docs.astral.sh/uv/).
-- [Ollama](https://ollama.com/).
+- [uv](https://docs.astral.sh/uv/) for Python environment and dependency management.
+- [Ollama](https://ollama.com/) for local LLM inference.
+- The project's generated FAISS index and document metadata (see [Data and Index Preparation](#data-and-index-preparation)).
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/TechDoc-AI.git
+git clone https://github.com/abdo-sabrah/TechDoc-AI.git
 cd TechDoc-AI
 ```
 
-### 2. Install dependencies
+### 2. Install the project dependencies
 
 ```bash
 uv sync
 ```
 
-### 3. Download the local language model
+This creates the project environment and installs the dependencies declared in `pyproject.toml` and `uv.lock`.
+
+### 3. Set up Ollama and Qwen
+
+Install Ollama, then download the model used by the application:
 
 ```bash
 ollama pull qwen2.5:1.5b
 ```
 
-Make sure Ollama is running before executing workflows that use the language model.
+Make sure the Ollama service is running before using the application. If it is not already running, start it in a separate terminal:
+
+```bash
+ollama serve
+```
+
+### 4. Prepare the FAISS index
+
+The Streamlit application loads its index from:
+
+```text
+data/processed/faiss_index/
+├── faiss.index
+└── documents.jsonl
+```
+
+Both files are required. The index and processed data are excluded from Git, so cloning the repository does not provide them automatically.
+
+See the next section for the data-preparation requirements before launching the app.
+
+### 5. Launch the Streamlit application
+
+From the repository root, run:
+
+```bash
+uv run streamlit run app.py
+```
+
+Streamlit will print a local URL (normally `http://localhost:8501`) that you can open in your browser.
+
+## Data and Index Preparation
+
+TechDoc AI does not currently include a one-command, end-to-end dataset preparation script or the generated FAISS index. The original industrial PDF manuals and intermediate processing artifacts are not committed to the repository.
+
+To reproduce the application index, the preparation workflow must produce the chunk records expected by `FaissVectorStore.build()`, then save the index and its document metadata to `data/processed/faiss_index/`. The relevant implementation modules include:
+
+1. `src/techdoc_ai/ingestion/` for PDF ingestion and document/table processing.
+2. `src/techdoc_ai/ingestion/document_content_builder.py` for combining page content and structured records into a unified corpus.
+3. `src/techdoc_ai/ingestion/chunking_processor.py` for creating searchable chunks from the unified corpus.
+4. `src/techdoc_ai/retrieval/embedding_model.py` and `src/techdoc_ai/retrieval/vector_store.py` for embedding the chunks and building/saving the FAISS index.
+
+Some structured extraction stages depend on intermediate JSON files produced during document/table processing. Those inputs, the source manuals, and the generated index must be supplied or recreated before the application can run. Do not treat the module list above as a ready-to-run sequence of commands; the repository does not yet provide a single orchestrator for the complete preparation workflow.
+
+The application expects the saved index at the exact path shown above and validates that the FAISS index and `documents.jsonl` metadata are both present and consistent when loading it.
 
 ## Testing
 
@@ -354,14 +404,16 @@ uv run pytest tests/test_rag_pipeline.py -v
 
 ## Current Development Status
 
-The core document ingestion, structured extraction, embedding, retrieval, and RAG implementation has been completed and evaluated on the current benchmark.
+The core document ingestion, structured extraction, embedding, retrieval, and RAG components are implemented and evaluated on the current benchmarks. A Streamlit application is available through the root-level `app.py` entry point.
+
+The repository currently requires the generated FAISS index and document metadata to be prepared separately; a complete one-command data-preparation workflow remains future work.
 
 Further development will focus on:
 
 - Expanding evaluation across additional manuals.
 - Improving Arabic response consistency.
 - Evaluating more complex technical tables.
-- Building a user-facing application.
+- Making data preparation and index generation reproducible.
 - Improving robustness and performance.
 
 ## Author
